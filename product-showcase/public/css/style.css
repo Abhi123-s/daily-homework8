@@ -1,0 +1,60 @@
+/* Simple styles for the product table */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f8fb;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 20px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-radius: 6px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+.notice {
+  padding: 10px;
+  margin-bottom: 12px;
+  background: #e6f7e6;
+  border: 1px solid #cde7cd;
+  border-radius: 4px;
+  color: #256029;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.products-table th,
+.products-table td {
+  border: 1px solid #e0e6ef;
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.products-table th {
+  background: #f1f5fb;
+  font-weight: 600;
+}
+
+.products-table button {
+  padding: 6px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.products-table button:hover {
+  opacity: 0.9;
+}

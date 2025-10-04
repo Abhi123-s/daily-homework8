@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Products - Showcase</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Product Showcase</h1>
+
+    <% if (msg) { %>
+      <div class="notice"><%= decodeURIComponent(msg) %></div>
+    <% } %>
+
+    <table class="products-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Price</th>
+          <th>Send</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% products.forEach(function(p) { %>
+          <tr>
+            <td><%= p.name %></td>
+            <td><%= p.description %></td>
+            <td><%= p.price %></td>
+            <td>
+              <form action="/products/email" method="post">
+                <input type="hidden" name="productId" value="<%= p._id %>">
+                <button type="submit">Email</button>
+              </form>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
